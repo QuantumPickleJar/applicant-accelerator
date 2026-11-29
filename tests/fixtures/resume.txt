@@ -1,0 +1,10 @@
+Alex Example
+alex@example.com
+555-010-0100
+https://github.com/example
+Skills
+TypeScript, SQL
+Education
+Example University
+Experience
+Fictional Labs
