@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "profileName": "Alex Example",
+  "personal": {
+    "firstName": "Alex",
+    "lastName": "Example",
+    "email": "alex@example.com",
+    "phone": "555-010-0100",
+    "username": null
+  },
+  "address": {
+    "line1": null,
+    "line2": null,
+    "city": "Exampleville",
+    "state": null,
+    "postalCode": null,
+    "country": "US"
+  },
+  "summary": "Fictional software developer",
+  "employmentHistory": [
+    {
+      "employer": "Fictional Labs",
+      "title": "Developer",
+      "startDate": "2022-01",
+      "endDate": "2023-01",
+      "current": null,
+      "description": "Fictional work"
+    },
+    {
+      "employer": "Example Inc",
+      "title": "Tester",
+      "startDate": "2020-01",
+      "endDate": "2021-01",
+      "current": null,
+      "description": "Fictional testing"
+    }
+  ],
+  "education": [
+    {
+      "school": "Example University",
+      "degree": "BS",
+      "field": "Computing",
+      "startDate": "2016-01",
+      "endDate": "2020-01"
+    },
+    {
+      "school": "Fictional College",
+      "degree": "Certificate",
+      "field": "Testing",
+      "startDate": "2021-01",
+      "endDate": "2022-01"
+    }
+  ],
+  "skills": ["TypeScript", "SQL"],
+  "certifications": [],
+  "references": [],
+  "urls": {
+    "portfolio": null,
+    "linkedin": null,
+    "github": null
+  },
+  "preferences": {
+    "authorizedToWork": null,
+    "requiresSponsorship": null,
+    "willingToRelocate": null,
+    "desiredSalary": null,
+    "availabilityDate": null,
+    "schedule": null,
+    "employmentType": null
+  },
+  "resumePath": null,
+  "coverLetterPath": null,
+  "answers": {},
+  "presets": {
+    "software": {
+      "resumePath": "../tests/fixtures/resume.txt",
+      "summary": "Fictional software developer",
+      "skills": ["TypeScript", "SQL"],
+      "answers": {}
+    },
+    "technical-support": {
+      "resumePath": "../tests/fixtures/resume.txt",
+      "summary": "Fictional technical support candidate",
+      "skills": ["Troubleshooting"],
+      "answers": {}
+    }
+  },
+  "employerOverrides": {}
+}
